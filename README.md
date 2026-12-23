@@ -1,5 +1,12 @@
 # SFB-YOLOv8
  SFB-YOLOv8 object detection model.
+## Download
+
+The complete SFB-YOLOv8 project, including the modified Ultralytics 8.3.240 source code, model configuration files, training and evaluation scripts, and datasets, is available for download below.
+
+**[Download Ultralytics8.3.240.rar (1.7 GB)](https://github.com/caoyiming63/SFB-YOLOv8/releases/download/V1.0/Ultralytics8.3.240.rar)**
+
+After downloading, extract the archive and follow the instructions below.
 ## 1. Project Overview
 
 To facilitate the reproduction of the experimental results reported
