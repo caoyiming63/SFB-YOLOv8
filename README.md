@@ -1,5 +1,5 @@
 # SFB-YOLOv8
- SFB-YOLOv8 object detection model.
+Official implementation of **SFB-YOLOv8: A lightweight model for tomato maturity detection in complex greenhouse scenes**.
 ## Download
 
 The complete SFB-YOLOv8 project, including the modified Ultralytics 8.3.240 source code, model configuration files, training and evaluation scripts, and datasets, is available for download below.
@@ -9,15 +9,9 @@ The complete SFB-YOLOv8 project, including the modified Ultralytics 8.3.240 sour
 After downloading, extract the archive and follow the instructions below.
 ## 1. Project Overview
 
-To facilitate the reproduction of the experimental results reported
-in our paper, we have made the complete experimental workspace based
-on Ultralytics 8.3.240 publicly available at
-https://github.com/caoyiming63/SFB-YOLOv8/.
+SFB-YOLOv8 is a lightweight tomato maturity detector developed for complex greenhouse scenes. It integrates ShuffleNetv2-DynamicConv, C2f_Faster, and BiFPN into the YOLOv8n architecture to improve detection performance while reducing model complexity.
 
-The repository includes the source code of the proposed modules,
-model configuration files, pre-split datasets, and training scripts.
-Researchers can download the entire project to their local computers
-and reproduce the experiments by following the instructions below.
+The following instructions describe how to reproduce the experiments reported in our paper.
 
 ## 2. Project Structure
 
